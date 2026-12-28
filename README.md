@@ -1,4 +1,4 @@
-# Understanding Azure Kubernetes Service
+# Deploying NGINX on Azure Kubernetes Service
 
 Hands-on Azure laboratory demonstrating Azure Kubernetes Service (AKS) fundamentals: reviewing a running AKS cluster and its node pool and networking configuration in the Azure portal, deploying an NGINX workload with a Kubernetes Deployment YAML manifest, exposing it externally with a LoadBalancer Service YAML manifest, and validating the application through its public IP address and the deployment and pod status in the portal.
 
