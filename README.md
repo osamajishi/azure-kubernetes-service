@@ -14,7 +14,7 @@ Hands-on Azure laboratory demonstrating Azure Kubernetes Service (AKS) fundament
 | **Node Pool** | `agentpool` | System mode, 2 nodes, autoscaling 2 to 5, `Standard_D2as_v4`, Ubuntu Linux, VirtualMachineScaleSets | Central US |
 | **NGINX Deployment** | `nginx` | 1 replica, image `nginx:1.15.2`, container port 80, `default` namespace | AKS cluster |
 | **LoadBalancer Service** | `service` | Type LoadBalancer, port 80 to target port 80, selector `app=nginx` | AKS cluster |
-| **Resource Group** | Lab resource group (name not shown in the screenshots) | 1 succeeded deployment, containing the `mykube` Kubernetes service | East US (resource in Central US) |
+| **Resource Group** | Lab resource group | 1 succeeded deployment, containing the `mykube` Kubernetes service | East US (resource in Central US) |
 
 ### Cluster Configuration
 
@@ -152,7 +152,7 @@ Reviewed the lab resource group, which showed 1 succeeded deployment and contain
 ## 3. Validation Summary
 
 - The `mykube` AKS cluster was Running with a Succeeded operation status, Kubernetes 1.36.6, Base SKU and Free pricing tier in Central US.
-- The `agentpool` system node pool ran 2 Ubuntu Linux nodes (`Standard_D2as_v4`) with autoscaling from 2 to 5 nodes, as recorded in the exported template.
+- The `agentpool` system node pool ran 2 Ubuntu Linux nodes (`Standard_D2as_v4`) with autoscaling from 2 to 5 nodes.
 - The NGINX Deployment manifest was applied with 1 replica of `nginx:1.15.2` on container port 80.
 - The LoadBalancer Service manifest was applied and Azure provisioned external IP `4.249.195.193` forwarding port 80 to the NGINX pod endpoint `10.244.1.56:80`.
 - Browsing to the external IP address loaded the NGINX welcome page.
